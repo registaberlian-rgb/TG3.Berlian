@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.tugas3"
+    namespace = "com.example.tugas5"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.tugas3"
+        applicationId = "com.example.tugas5"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -50,10 +50,16 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
     testImplementation(libs.junit)
+    implementation("androidx.navigation:navigation-compose:2.7.7")
+    implementation(platform("androidx.compose:compose-bom:2024.05.00"))
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.material3:material3")
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+    implementation("androidx.navigation:navigation-compose:2.7.7")
+
 }
